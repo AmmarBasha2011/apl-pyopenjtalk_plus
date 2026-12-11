@@ -1,0 +1,20 @@
+{
+  "name": "pyopenjtalk_plus",
+  "package": "pyopenjtalk-plus",
+  "version": "1.0.0",
+  "title": "مكتبة pyopenjtalk_plus للغة APL",
+  "description": "مكتبة pyopenjtalk للغة APL. كلمات عربية للغة APL تلف حزمة pyopenjtalk.",
+  "entry": "pyopenjtalk_plus_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyopenjtalk-plus"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyopenjtalk_plus"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyopenjtalk_plus"
+}
