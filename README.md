@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة pyopenjtalk_plus للغة APL
 
 مكتبة pyopenjtalk للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyopenjtalk`.
